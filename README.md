@@ -7,6 +7,9 @@ A full-stack catalogue portal for the **Internet Movies Rental Company (IMR)**, 
 Next.js 16 and Supabase. Every film lists its **title, cast and release year**, and
 administrators can **add, edit and delete** films directly on the catalogue page.
 
+**Live site:** <https://assignment-3-nu-pink.vercel.app>
+**Repository:** <https://github.com/SAIT-CPRG-306/assignment-3>
+
 ---
 
 ## Two tiers of access
@@ -161,7 +164,10 @@ appears in the zod schema and in the database `CHECK` constraint, so the two can
 
 ## Deployment
 
-Deployed on Vercel. To deploy your own copy:
+Deployed on Vercel at <https://assignment-3-nu-pink.vercel.app>, built from the `main`
+branch of this repository — pushing to `main` triggers a new deployment.
+
+To deploy your own copy:
 
 1. Import the repository at [vercel.com/new](https://vercel.com/new).
 2. Add `NEXT_PUBLIC_SUPABASE_URL` and `NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY` under
