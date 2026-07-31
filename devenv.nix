@@ -15,5 +15,8 @@
     };
   };
 
+  # Next.js reads .env itself, so devenv does not need to load it too.
+  dotenv.disableHint = true;
+
   # See full reference at https://devenv.sh/reference/options/
 }
