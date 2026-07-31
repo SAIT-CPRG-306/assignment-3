@@ -23,7 +23,8 @@
 
 import Link from "next/link";
 import { useActionState } from "react";
-import { signUp, EMPTY_AUTH_STATE } from "@/app/actions/auth";
+import { signUp } from "@/app/actions/auth";
+import { EMPTY_AUTH_STATE } from "@/lib/form-state";
 
 export default function SignupForm({ next }: { next: string }) {
   const [state, formAction, isPending] = useActionState(signUp, EMPTY_AUTH_STATE);

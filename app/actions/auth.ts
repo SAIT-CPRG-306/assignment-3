@@ -25,20 +25,10 @@ import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createClient } from "@/utils/supabase/server";
 import { safeNextPath } from "@/lib/guards";
-import {
-  signInSchema,
-  signUpSchema,
-  validate,
-  type AuthFieldErrors,
-} from "@/lib/schemas";
-
-/** What the auth forms render: a whole-form error, or per-field messages. */
-export type AuthFormState = {
-  error: string | null;
-  fieldErrors: AuthFieldErrors;
-};
-
-export const EMPTY_AUTH_STATE: AuthFormState = { error: null, fieldErrors: {} };
+import { signInSchema, signUpSchema, validate } from "@/lib/schemas";
+// A "use server" module may only export async functions, so the state shape and
+// its empty value live in lib/form-state.ts rather than here.
+import type { AuthFormState } from "@/lib/form-state";
 
 // -----------------------------------------------------------------------------
 // Sign in
